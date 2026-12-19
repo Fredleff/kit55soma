@@ -1,5 +1,5 @@
 window.KIT55_MEDIA = {
-  enabled: true,
+  enabled: false, // Paused until a new approved Weekend Send-Off workflow is defined.
 
   /*
     The weekend dispatch is scheduled in Pacific Time so every visitor sees
