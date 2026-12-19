@@ -23,5 +23,5 @@ The real question is not only when do we pay, but when does the cash return?`,
   ctaLabel: "Join the discussion on LinkedIn",
   ctaUrl: "https://www.linkedin.com/feed/update/urn:li:activity:7509375249675898880/",
 
-  calendarUrl: ""
+  calendarUrl: "https://calendly.com/fred-kit55soma/30min"
 };
